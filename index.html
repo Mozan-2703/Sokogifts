@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoKo Gifts | هدايا مخصصة بلمسة شخصية</title>
+<meta name="description" content="SoKo Gifts علامة تجارية متخصصة في تنسيق وتصميم الهدايا المخصصة في عطبرة.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{cairo:['Cairo','sans-serif']},colors:{ink:'#050505',coal:'#121110',gold:'#E8A317',gold2:'#F7CB4D',gold3:'#9A6508',cream:'#FBF6EA'}}}}</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;background:#050505;color:#f3ead6}
+.gold-text{background:linear-gradient(135deg,#F7CB4D,#E8A317 50%,#B8780F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-gold{background:linear-gradient(135deg,#F7CB4D,#E8A317 55%,#B8780F);color:#050505;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(232,163,23,.35)}
+.btn-line{border:1.5px solid #E8A317;color:#F7CB4D;font-weight:700;transition:background .2s}
+.btn-line:hover{background:rgba(232,163,23,.12)}
+.card{background:#121110;border:1px solid rgba(232,163,23,.22);border-radius:18px}
+.light{background:#FBF6EA;color:#2a2418}
+.chip{border:1px solid rgba(232,163,23,.4);color:#F7CB4D;border-radius:999px;padding:.35rem 1.1rem;font-weight:600;transition:.2s}
+.chip.active,.chip:hover{background:#E8A317;color:#050505}
+.work.hide{display:none}
+.glow{background:radial-gradient(circle at 70% 30%,rgba(232,163,23,.22),transparent 55%)}
+input,textarea,select{background:#0b0a09;border:1px solid rgba(232,163,23,.3);border-radius:12px;padding:.8rem 1rem;width:100%;color:#f3ead6}
+input:focus,textarea:focus{outline:2px solid #E8A317}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn-gold:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="fixed top-0 inset-x-0 z-50 bg-ink/90 backdrop-blur border-b border-gold/20">
+ <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="#home" class="flex items-center gap-2"><img src="logo.png" alt="SoKo Gifts" class="h-12 w-12 object-contain rounded-full"><span class="font-extrabold gold-text text-lg">SoKo Gifts</span></a>
+  <nav class="hidden lg:flex gap-6 text-sm font-semibold">
+   <a href="#home" class="hover:text-gold2">الرئيسية</a><a href="#about" class="hover:text-gold2">من نحن</a><a href="#services" class="hover:text-gold2">خدماتنا</a><a href="#works" class="hover:text-gold2">أعمالنا</a><a href="#reviews" class="hover:text-gold2">آراء العملاء</a><a href="#contact" class="hover:text-gold2">تواصل معنا</a>
+  </nav>
+  <div class="flex items-center gap-2">
+   <a href="https://wa.me/249114069473" target="_blank" rel="noopener" class="btn-gold rounded-full px-5 py-2 text-sm">تواصل معنا</a>
+   <button id="menuBtn" class="lg:hidden p-2 text-gold2" aria-label="القائمة"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h20M3 13h20M3 19h20"/></svg></button>
+  </div>
+ </div>
+ <nav id="mobileMenu" class="hidden lg:hidden bg-coal border-t border-gold/20 px-4 py-3 flex-col gap-3 font-semibold">
+  <a href="#home" class="block py-1">الرئيسية</a><a href="#about" class="block py-1">من نحن</a><a href="#services" class="block py-1">خدماتنا</a><a href="#works" class="block py-1">أعمالنا</a><a href="#reviews" class="block py-1">آراء العملاء</a><a href="#contact" class="block py-1">تواصل معنا</a>
+ </nav>
+</header>
+
+<!-- Hero -->
+<section id="home" class="glow pt-28 pb-20 px-4">
+ <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+  <div>
+   <span class="inline-block chip text-sm mb-5">علامة متخصصة في الهدايا المخصصة</span>
+   <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">نحوّل اللحظات البسيطة<br><span class="gold-text">إلى ذكريات مميزة</span></h1>
+   <p class="mt-5 text-lg text-[#d8ccb0] max-w-lg leading-8">هدايا تجمع بين الأناقة والإبداع واللمسات الشخصية، نصممها وننسقها خصيصاً لمن تحب.</p>
+   <div class="mt-8 flex flex-wrap gap-3">
+    <a href="https://wa.me/249114069473" target="_blank" rel="noopener" class="btn-gold rounded-full px-8 py-3">اطلب هديتك</a>
+    <a href="#services" class="btn-line rounded-full px-8 py-3">استكشف خدماتنا</a>
+   </div>
+  </div>
+  <div class="flex justify-center"><img src="logo.png" alt="شعار SoKo Gifts" class="w-72 md:w-96 rounded-3xl border border-gold/30 shadow-[0_0_60px_rgba(232,163,23,.25)]"></div>
+ </div>
+</section>
+
+<!-- Partners -->
+<section class="bg-coal border-y border-gold/20 py-10 px-4">
+ <h2 class="text-center text-gold2 font-bold mb-6">شركاء النجاح</h2>
+ <div class="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+  <!-- استبدل كل مربع بشعار شريك حقيقي: <img src="partner1.png" alt="اسم الشريك"> -->
+  <div class="h-20 rounded-xl border border-dashed border-gold/30 flex items-center justify-center text-gold/60 text-sm">شريكك هنا</div>
+  <div class="h-20 rounded-xl border border-dashed border-gold/30 flex items-center justify-center text-gold/60 text-sm">شريكك هنا</div>
+  <div class="h-20 rounded-xl border border-dashed border-gold/30 flex items-center justify-center text-gold/60 text-sm">شريكك هنا</div>
+  <div class="h-20 rounded-xl border border-dashed border-gold/30 flex items-center justify-center text-gold/60 text-sm">شريكك هنا</div>
+  <div class="h-20 rounded-xl border border-dashed border-gold/30 flex items-center justify-center text-gold/60 text-sm">شريكك هنا</div>
+  <div class="h-20 rounded-xl border border-dashed border-gold/30 flex items-center justify-center text-gold/60 text-sm">شريكك هنا</div>
+ </div>
+</section>
+
+<!-- About -->
+<section id="about" class="light py-20 px-4">
+ <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+  <div class="bg-ink rounded-3xl p-10 flex justify-center border-4 border-gold/60"><img src="logo.png" alt="SoKo Gifts" class="w-64"></div>
+  <div>
+   <h2 class="text-3xl md:text-4xl font-extrabold mb-4 text-ink">SoKo Gifts <span class="text-gold3">من نحن</span></h2>
+   <p class="leading-9 text-lg text-[#4a3f2a]">SoKo Gifts علامة تجارية متخصصة في تنسيق وتصميم الهدايا المخصصة، تهدف إلى تحويل اللحظات البسيطة إلى ذكريات مميزة، من خلال هدايا تجمع بين الأناقة والإبداع واللمسات الشخصية.</p>
+   <ul class="mt-6 space-y-3 font-semibold">
+    <li class="flex gap-3"><span class="text-gold3">✔</span> تصاميم مخصصة لكل مناسبة</li>
+    <li class="flex gap-3"><span class="text-gold3">✔</span> اهتمام بأدق تفاصيل التنسيق والتغليف</li>
+    <li class="flex gap-3"><span class="text-gold3">✔</span> لمسة شخصية تجعل الهدية لا تُنسى</li>
+    <li class="flex gap-3"><span class="text-gold3">✔</span> طلب سهل وسريع عبر الواتساب</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-20 px-4">
+ <div class="max-w-6xl mx-auto">
+  <h2 class="text-3xl md:text-4xl font-extrabold text-center gold-text">خدماتنا</h2>
+  <p class="text-center text-[#d8ccb0] mt-2 mb-12">كل ما تحتاجه لهدية تليق بمن تحب</p>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+   <div class="card p-7 hover:border-gold transition"><div class="text-4xl mb-4">🎁</div><h3 class="font-bold text-xl text-gold2 mb-2">صناديق هدايا مخصصة</h3><p class="text-[#cfc3a8] leading-7">صناديق أنيقة نختار محتواها وتصميمها حسب ذوق المُهدى إليه.</p></div>
+   <div class="card p-7 hover:border-gold transition"><div class="text-4xl mb-4">💐</div><h3 class="font-bold text-xl text-gold2 mb-2">تنسيق الورد والشوكولاتة</h3><p class="text-[#cfc3a8] leading-7">باقات ورد وتشكيلات شوكولاتة منسقة بذوق رفيع.</p></div>
+   <div class="card p-7 hover:border-gold transition"><div class="text-4xl mb-4">💌</div><h3 class="font-bold text-xl text-gold2 mb-2">برطمانات الرسائل وبطاقات التهنئة</h3><p class="text-[#cfc3a8] leading-7">رسائل ومشاعر تُكتب وتُقدَّم بشكل مميز ومؤثر.</p></div>
+   <div class="card p-7 hover:border-gold transition"><div class="text-4xl mb-4">🧶</div><h3 class="font-bold text-xl text-gold2 mb-2">هدايا يدوية</h3><p class="text-[#cfc3a8] leading-7">قطع مصنوعة يدوياً مثل دمى الكروشيه بتفاصيل دافئة.</p></div>
+   <div class="card p-7 hover:border-gold transition"><div class="text-4xl mb-4">🎀</div><h3 class="font-bold text-xl text-gold2 mb-2">تغليف الهدايا وتنسيقها</h3><p class="text-[#cfc3a8] leading-7">تغليف احترافي يمنح هديتك إطلالة فاخرة.</p></div>
+   <div class="card p-7 hover:border-gold transition"><div class="text-4xl mb-4">🎓</div><h3 class="font-bold text-xl text-gold2 mb-2">هدايا المناسبات</h3><p class="text-[#cfc3a8] leading-7">هدايا التخرج وأعياد الميلاد والنجاح وكل لحظة تستحق الاحتفال.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- Stats -->
+<section class="bg-coal border-y border-gold/30 py-14 px-4">
+ <div class="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+  <div class="card py-8"><div class="text-5xl font-extrabold gold-text"><span class="count" data-to="1000">0</span>+</div><p class="mt-2 text-[#cfc3a8]">هدية قدمناها</p></div>
+  <div class="card py-8"><div class="text-5xl font-extrabold gold-text"><span class="count" data-to="6">0</span></div><p class="mt-2 text-[#cfc3a8]">خدمات متنوعة</p></div>
+  <div class="card py-8"><div class="text-5xl font-extrabold gold-text"><span class="count" data-to="100">0</span>%</div><p class="mt-2 text-[#cfc3a8]">لمسة شخصية</p></div>
+ </div>
+</section>
+
+<!-- Works -->
+<section id="works" class="light py-20 px-4">
+ <div class="max-w-6xl mx-auto">
+  <h2 class="text-3xl md:text-4xl font-extrabold text-center text-ink">أحدث أعمالنا</h2>
+  <p class="text-center text-[#6b5d3d] mt-2 mb-8">نماذج من تصاميمنا</p>
+  <div id="filters" class="flex flex-wrap justify-center gap-2 mb-10">
+   <button class="chip active !text-ink" data-f="all">الكل</button>
+   <button class="chip !text-gold3" data-f="boxes">صناديق</button>
+   <button class="chip !text-gold3" data-f="flowers">ورد وشوكولاتة</button>
+   <button class="chip !text-gold3" data-f="cards">بطاقات ورسائل</button>
+   <button class="chip !text-gold3" data-f="handmade">يدوية</button>
+   <button class="chip !text-gold3" data-f="occasions">مناسبات</button>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+   <!-- لإضافة صورك: ضع <img src="work1.jpg"> بدل الإيموجي داخل كل بطاقة -->
+   <article class="work rounded-2xl overflow-hidden bg-white shadow" data-c="boxes"><div class="h-44 bg-gradient-to-br from-ink to-[#3a2a08] flex items-center justify-center text-6xl">🎁</div><div class="p-4"><span class="text-xs text-gold3 font-bold">صناديق</span><h3 class="font-bold text-ink">صندوق هدية فاخر</h3></div></article>
+   <article class="work rounded-2xl overflow-hidden bg-white shadow" data-c="flowers"><div class="h-44 bg-gradient-to-br from-ink to-[#3a2a08] flex items-center justify-center text-6xl">💐</div><div class="p-4"><span class="text-xs text-gold3 font-bold">ورد وشوكولاتة</span><h3 class="font-bold text-ink">باقة ورد مع شوكولاتة</h3></div></article>
+   <article class="work rounded-2xl overflow-hidden bg-white shadow" data-c="cards"><div class="h-44 bg-gradient-to-br from-ink to-[#3a2a08] flex items-center justify-center text-6xl">💌</div><div class="p-4"><span class="text-xs text-gold3 font-bold">بطاقات ورسائل</span><h3 class="font-bold text-ink">برطمان رسائل</h3></div></article>
+   <article class="work rounded-2xl overflow-hidden bg-white shadow" data-c="handmade"><div class="h-44 bg-gradient-to-br from-ink to-[#3a2a08] flex items-center justify-center text-6xl">🧸</div><div class="p-4"><span class="text-xs text-gold3 font-bold">يدوية</span><h3 class="font-bold text-ink">دمية كروشيه</h3></div></article>
+   <article class="work rounded-2xl overflow-hidden bg-white shadow" data-c="occasions"><div class="h-44 bg-gradient-to-br from-ink to-[#3a2a08] flex items-center justify-center text-6xl">🎓</div><div class="p-4"><span class="text-xs text-gold3 font-bold">مناسبات</span><h3 class="font-bold text-ink">هدية تخرج</h3></div></article>
+   <article class="work rounded-2xl overflow-hidden bg-white shadow" data-c="occasions"><div class="h-44 bg-gradient-to-br from-ink to-[#3a2a08] flex items-center justify-center text-6xl">🎂</div><div class="p-4"><span class="text-xs text-gold3 font-bold">مناسبات</span><h3 class="font-bold text-ink">هدية عيد ميلاد</h3></div></article>
+  </div>
+ </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="py-20 px-4">
+ <div class="max-w-6xl mx-auto">
+  <h2 class="text-3xl md:text-4xl font-extrabold text-center gold-text">آراء عملائنا</h2>
+  <p class="text-center text-[#d8ccb0] mt-2 mb-12">ماذا يقولون عن هدايانا</p>
+  <!-- استبدل النصوص التالية بآراء عملائك الحقيقية -->
+  <div class="grid md:grid-cols-3 gap-6">
+   <div class="card p-7"><div class="text-gold2 text-4xl leading-none">“</div><p class="leading-8 text-[#d8ccb0]">تغليف أنيق وتفاصيل مدروسة، والهدية وصلت كما تخيلتها تماماً.</p><div class="text-gold mt-3">★★★★★</div><p class="font-bold mt-1">اسم العميل</p></div>
+   <div class="card p-7"><div class="text-gold2 text-4xl leading-none">“</div><p class="leading-8 text-[#d8ccb0]">صندوق الهدية المخصص أسعد صديقتي كثيراً، وكل عنصر فيه كان بذوق رفيع.</p><div class="text-gold mt-3">★★★★★</div><p class="font-bold mt-1">اسم العميلة</p></div>
+   <div class="card p-7"><div class="text-gold2 text-4xl leading-none">“</div><p class="leading-8 text-[#d8ccb0]">تعامل راقٍ وسرعة في التنفيذ، وسأطلب منهم في كل مناسبة.</p><div class="text-gold mt-3">★★★★★</div><p class="font-bold mt-1">اسم العميل</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-coal border-t border-gold/30 py-20 px-4">
+ <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10">
+  <div>
+   <h2 class="text-3xl font-extrabold gold-text mb-3">تواصل معنا</h2>
+   <p class="text-[#d8ccb0] mb-6 leading-8">أخبرنا عن المناسبة وسنصمم لك هدية تشبه من تحب.</p>
+   <ul class="space-y-4">
+    <li><a class="flex items-center gap-3 hover:text-gold2" href="https://wa.me/249114069473" target="_blank" rel="noopener"><span class="text-2xl">💬</span> واتساب: <span dir="ltr">0114069473</span></a></li>
+    <li><a class="flex items-center gap-3 hover:text-gold2" href="mailto:kimjity8@gmail.com"><span class="text-2xl">✉️</span> <span dir="ltr">kimjity8@gmail.com</span></a></li>
+    <li class="flex items-center gap-3"><span class="text-2xl">📍</span> عطبرة</li>
+   </ul>
+  </div>
+  <form id="form" class="card p-6 space-y-4">
+   <input id="fn" required placeholder="الاسم">
+   <select id="fs"><option>صناديق هدايا مخصصة</option><option>تنسيق الورد والشوكولاتة</option><option>برطمانات الرسائل وبطاقات التهنئة</option><option>هدايا يدوية</option><option>تغليف الهدايا وتنسيقها</option><option>هدايا المناسبات</option></select>
+   <textarea id="fm" rows="4" required placeholder="اكتب تفاصيل طلبك"></textarea>
+   <button type="submit" class="btn-gold rounded-full w-full py-3">أرسل الطلب عبر واتساب</button>
+  </form>
+ </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-ink border-t border-gold/20 py-10 px-4">
+ <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+  <div class="flex items-center gap-3"><img src="logo.png" alt="SoKo Gifts" class="h-14 w-14 object-contain rounded-full"><div><div class="font-extrabold gold-text">SoKo Gifts</div><div class="text-sm text-[#a99d83]">هدايا مخصصة بلمسة شخصية</div></div></div>
+  <nav class="flex flex-wrap justify-center gap-5 text-sm"><a href="#about" class="hover:text-gold2">من نحن</a><a href="#services" class="hover:text-gold2">خدماتنا</a><a href="#works" class="hover:text-gold2">أعمالنا</a><a href="#contact" class="hover:text-gold2">تواصل معنا</a></nav>
+  <p class="text-sm text-[#a99d83]">© 2026 SoKo Gifts. جميع الحقوق محفوظة</p>
+ </div>
+</footer>
+
+<a href="https://wa.me/249114069473" target="_blank" rel="noopener" aria-label="واتساب" class="fixed bottom-5 left-5 z-50 btn-gold rounded-full w-14 h-14 flex items-center justify-center text-2xl">💬</a>
+
+<script>
+const mb=document.getElementById('menuBtn'),mm=document.getElementById('mobileMenu');
+mb.onclick=()=>{mm.classList.toggle('hidden');mm.classList.toggle('flex')};
+mm.querySelectorAll('a').forEach(a=>a.onclick=()=>{mm.classList.add('hidden');mm.classList.remove('flex')});
+document.querySelectorAll('#filters .chip').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('#filters .chip').forEach(x=>{x.classList.remove('active','!text-ink');x.classList.add('!text-gold3')});
+ b.classList.add('active','!text-ink');b.classList.remove('!text-gold3');
+ document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f));
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
+ const to=+e.target.dataset.to;let n=0;const st=Math.max(1,Math.ceil(to/60));
+ const t=setInterval(()=>{n=Math.min(to,n+st);e.target.textContent=n;if(n>=to)clearInterval(t)},25)}));
+document.querySelectorAll('.count').forEach(c=>io.observe(c));
+document.getElementById('form').onsubmit=e=>{e.preventDefault();
+ const m=`مرحباً SoKo Gifts\nالاسم: ${fn.value}\nالخدمة: ${fs.value}\nالتفاصيل: ${fm.value}`;
+ window.open('https://wa.me/249114069473?text='+encodeURIComponent(m),'_blank')};
+</script>
+</body>
+</html>
